@@ -43,7 +43,7 @@
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.0",
     "dotenv": "^16.0.3",
-    "firebase-admin": "^11.10.0",
+    "firebase-admin": "^14.7.0",
     "install": "^0.13.0",
     "ioredis": "^5.3.2",
     "moment": "^2.29.4",
